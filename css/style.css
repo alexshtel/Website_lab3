@@ -1,0 +1,192 @@
+/* ========== Базове ========== */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+/* ========== Хедер ========== */
+.header {
+    background: #0f1724;
+    color: #fff;
+    padding: 12px 20px;
+}
+.logo_block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo { width: 48px; height: 48px; object-fit: contain; }
+.brand h1 { margin: 0; font-size: 20px; }
+.slogan { margin: 0; font-size: 12px; opacity: 0.85; }
+
+.main-nav {
+    margin-top: 10px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.main-nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ========== Контейнер з трьома колонками ========== */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+    min-height: 400px;
+}
+
+/* Ліва колонка */
+.sidebar {
+    width: 200px;
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #e6e9f2;
+}
+.sidebar h2 { margin-top: 0; }
+.sidebar ul { padding-left: 16px; }
+.sidebar li { margin: 8px 0; }
+
+/* Основний вміст (гнучкий) */
+.content {
+    flex: 1; /* займає весь вільний простір */
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #e6e9f2;
+}
+
+/* Правий бічний блок */
+.rightbar {
+    width: 260px;
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #e6e9f2;
+}
+
+/* Карти товарів */
+.cards { display: flex; gap: 12px; flex-wrap: wrap; }
+.card {
+    width: 170px;
+    background: #f8fafc;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #eef2ff;
+}
+.card img { max-width: 100%; height: 100px; object-fit: cover; border-radius: 4px; }
+
+/* Футер */
+.footer {
+    background: #0f1724;
+    color: #bfcfe6;
+    text-align: center;
+    padding: 12px 10px;
+    margin-top: 20px;
+}
+
+/* Кнопка Купити */
+.buy-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.buy-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Основний контент */
+.content {
+    max-width: 1200px;   /* щоб контент не розтягувався на весь екран */
+    margin: 0 auto;      /* центрує блок по горизонталі */
+    padding: 20px;
+    text-align: center;  /* вирівнює заголовки по центру */
+}
+
+/* Контейнер для карток */
+.cards {
+    display: flex;
+    flex-wrap: wrap;         /* дозволяє карткам переноситися на новий рядок */
+    justify-content: center; /* центрує всі картки по горизонталі */
+    gap: 20px;               /* відстань між картками */
+    margin-top: 20px;
+}
+
+/* Окрема картка */
+.card {
+    background: #f9fafb;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Фото товару */
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Назва товару */
+.card h4 {
+    margin: 10px 0;
+}
+
+/* Ціна */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 8px 0;
+}
+
+/* Кнопка Купити */
+.buy-btn {
+    background: #eb2525;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.buy-btn:hover {
+    background: #2563eb !important;
+}
+
+.photo-small {
+    display: block;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.photo-small1 {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
